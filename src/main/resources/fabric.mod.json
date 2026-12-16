@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "nabs_voxy_height_compat",
+  "version": "1.3.0+26.3",
+  "name": "Nabs Voxy Height Compat",
+  "description": "Optimizes Voxy ingest and cache use for expanded dimensions.",
+  "environment": "client",
+  "mixins": [
+    "nabs_voxy_height_compat.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "26.3",
+    "fabricloader": ">=0.19.5",
+    "voxy": "=0.2.21-beta",
+    "flexible_build_height": ">=1.0.7",
+    "fabric-api": "*"
+  },
+  "entrypoints": {
+    "client": [
+      "io.github.nabs.voxyheight.VoxyHeightStats"
+    ]
+  }
+}

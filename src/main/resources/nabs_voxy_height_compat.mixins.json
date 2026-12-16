@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "io.github.nabs.voxyheight.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "VoxyRenderHeightMixin",
+    "VoxySparseLodMixin",
+    "VoxyLevelHeightMixin",
+    "VoxyWorldIdMixin",
+    "VoxyStorageHeightMixin",
+    "VoxySparseImportMixin",
+    "VoxySectionStorageBudgetMixin",
+    "VoxyWorldCacheBudgetMixin",
+    "VoxyIngestJobMixin", "CompactSectionMixin", "BuriedMeshMixin",
+    "VoxyIngestPerformanceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
